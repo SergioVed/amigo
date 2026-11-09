@@ -91,7 +91,7 @@ export const Prices = () => {
                         viewport={{ once: true, amount: 0.5 }}
                         transition={{ duration: 1.2, delay: 0.4, ease: "easeOut" }}
                     >
-                        Урок триває 55 хвилин • Ціни на уроки англійської та іспанської — однакові
+                        Урок триває 55 хвилин<br/>Ціни на уроки англійської та іспанської — однакові
                     </motion.p>
                 </header>
 
@@ -150,7 +150,7 @@ export const Prices = () => {
                                     {subscriptions.map((price, index) => (
                                         <motion.article
                                             className={styles.subscription_card}
-                                            key={`${price.title}-${index}`}
+                                            key={`${index}`}
                                             {...priceCardAnimation}
                                         >
                                             <h4>{price.title}</h4>

@@ -265,9 +265,9 @@ export const prices: SavedRecord<PriceProps>[] = [
   },
   {
     "id": 23,
-    "amount": 8100,
+    "amount": 8400,
     "title": "12 уроків",
-    "description": "₴675 / урок",
+    "description": "₴700 / урок",
     "type": "individual",
     "category": "subscription",
     "createdAt": "2026-07-31T19:14:50.834Z",
@@ -340,7 +340,7 @@ export const ceos: SavedRecord<CeoInfo>[] = [
     "id": 1,
     "name": "Марі",
     "email": "amigotestsiski@gmail.com",
-    "description": "7 років життя в Іспанії навчили мене однієї простої речі: мова змінює життя. Саме тому я створила  AMIGO — школу, де кожен студент знаходить свою людину для вивчення мови.",
+    "description": "7 років життя в Іспанії навчили мене однієї простої речі: мова змінює життя. Саме тому я створила AMIGO — школу, де кожен студент знаходить свою людину для вивчення мови.",
     "telegram": "@john_doe",
     "instagram": "@john.doe",
     "image": "https://res.cloudinary.com/dj39usfe5/image/upload/v1786488306/amigo/feedback/rlkkk2osau8eoa6ztxog.png",
