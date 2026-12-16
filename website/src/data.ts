@@ -142,6 +142,21 @@ export const teachers: SavedRecord<Teacher>[] = [
     "language": "SPANISH",
     "createdAt": "2026-09-26T14:43:07.402Z",
     "updatedAt": "2026-09-26T14:43:07.402Z"
+  },
+  {
+    "id": 32,
+    "avatarUrl": "https://res.cloudinary.com/dj39usfe5/image/upload/v1797425004/5220003398323737709_1.jpg",
+    "hasPriority": false,
+    "name": "Катерина",
+    "description": "Філолог та викладач іспанської мови з сертифікатом DELE C1. Навчання та життя в Сарагосі вплинули на професійний розвиток.",
+    "experience": 3,
+    "videoUrl": "https://www.instagram.com/reel/DgXUS06oP5T/?utm_source=ig_web_copy_link&jplx=MzRlODBiNWFlZA%3D%3D&avpt=MzRlODBiNWFlZA%3D%3D",
+    "superPower": "Пояснювати складне простими словами",
+    "favouriteWord": "Constancia — наполегливість, постійність. Саме системність веде до результату.",
+    "forStudent": "бути наставником, який супроводжує до мети, зробити навчання продуктивним і результативним.",
+    "language": "SPANISH",
+    "createdAt": "2026-09-26T14:43:07.402Z",
+    "updatedAt": "2026-09-26T14:43:07.402Z"
   }
 ]
 
