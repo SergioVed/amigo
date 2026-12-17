@@ -129,21 +129,6 @@ export const teachers: SavedRecord<Teacher>[] = [
     "updatedAt": "2026-09-26T14:33:28.227Z"
   },
   {
-    "id": 31,
-    "avatarUrl": "https://res.cloudinary.com/dj39usfe5/image/upload/v1790433786/amigo/teacher/htuv6uabyjipssjcztru.jpg",
-    "hasPriority": false,
-    "name": "Катя",
-    "description": "Сертифікат DELE C1. Закінчила магістратуру у Universidad de Murcia, Literatura Comparada Europea",
-    "experience": 11,
-    "videoUrl": "https://www.instagram.com/reel/DFqHrpCNUJO/?utm_source=ig_web_copy_link&stkn=NTc4MTIwNjQ2YQ==",
-    "superPower": "Розговорити навіть найсором’язливішого студента.",
-    "favouriteWord": "El melocotón — персик. Просто звучить дуже красиво 🍑",
-    "forStudent": "Пожертвувати навіть власним сном 😴",
-    "language": "SPANISH",
-    "createdAt": "2026-09-26T14:43:07.402Z",
-    "updatedAt": "2026-09-26T14:43:07.402Z"
-  },
-  {
     "id": 32,
     "avatarUrl": "https://res.cloudinary.com/dj39usfe5/image/upload/v1797425004/5220003398323737709_1.jpg",
     "hasPriority": false,
